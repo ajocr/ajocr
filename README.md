@@ -1,12 +1,12 @@
 # Hey, I'm Maame 👋🏾
 
-I'm a software engineer in San Diego who builds full-stack and AI-powered tools, with a growing focus on healthcare data and the systems that connect it.
+I'm a software engineer in San Diego who builds full-stack and AI-powered tools. I like working on systems where data has to move reliably between services, and I'm open to problems in any industry.
 
 ## What I'm about
 
-- 🏥 **Interoperability.** I have worked on healthcare software where data has to move securely between systems, including parsing HL7 messages from lab partners into searchable patient records.
+- 🔌 **Interoperability.** I have worked on healthcare software where data has to move securely between systems, including parsing HL7 messages from lab partners into searchable patient records.
 - 🤖 **AI agents and LLM tools.** I build with the Claude API and SDK, from conversational agents to retrieval systems that cite their sources.
-- 🌍 **A long-term goal.** I want to build a system that addresses the current state of fragmented data sharing in Ghana one day.
+- 🌍 **A long-term goal.** One day, I want to build a system that improves how data is shared across institutions in Ghana.
 - 📚 **Making tech accessible.** I love teaching, writing documentation, and recording demo GIFs so that people can actually use what I build.
 
 ## Things I've built
@@ -25,7 +25,7 @@ I'm a software engineer in San Diego who builds full-stack and AI-powered tools,
 
 ## Let's talk
 
-🤝 I'd love to collaborate on projects in health/fin/agric tech, infrastructure, and applied AI.
+🤝 I'd love to collaborate on projects in health, finance, and agriculture tech, as well as infrastructure and applied AI.
 
 💬 Ask me about anime, music, and Ghana.
 
